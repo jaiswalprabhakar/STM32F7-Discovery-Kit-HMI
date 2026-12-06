@@ -10,16 +10,52 @@
       </Text>
     </TextGroup>
     <TextGroup Id="Unsorted">
-      <Text Id="__SingleUse_HQWY" Alignment="Left" TypographyId="Typography6">
+      <Text Id="__SingleUse_BI4X" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">OK</Translation>
+      </Text>
+      <Text Id="__SingleUse_VC39" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">0</Translation>
+      </Text>
+      <Text Id="__SingleUse_FR6M" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">CLR</Translation>
+      </Text>
+      <Text Id="__SingleUse_F973" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">9</Translation>
+      </Text>
+      <Text Id="__SingleUse_CCII" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">8</Translation>
+      </Text>
+      <Text Id="__SingleUse_48A8" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">7</Translation>
+      </Text>
+      <Text Id="__SingleUse_KXOF" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">6</Translation>
+      </Text>
+      <Text Id="__SingleUse_IP29" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">5</Translation>
+      </Text>
+      <Text Id="__SingleUse_GF1K" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">4</Translation>
+      </Text>
+      <Text Id="__SingleUse_X3VO" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">3</Translation>
+      </Text>
+      <Text Id="__SingleUse_MHQD" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">2</Translation>
+      </Text>
+      <Text Id="__SingleUse_KXWE" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">1</Translation>
+      </Text>
+      <Text Id="__SingleUse_HQWY" Alignment="Left" TypographyId="Typography8">
         <Translation Language="GB">Enter 6-Digit OTP</Translation>
       </Text>
-      <Text Id="__SingleUse_I4M1" Alignment="Center" TypographyId="Typography6">
+      <Text Id="__SingleUse_I4M1" Alignment="Center" TypographyId="Typography8">
         <Translation Language="GB">&lt;&gt;</Translation>
       </Text>
-      <Text Id="__SingleUse_SS8T" Alignment="Left" TypographyId="Typography4">
+      <Text Id="__SingleUse_SS8T" Alignment="Left" TypographyId="Typography7">
         <Translation Language="GB">_ _ _ _ _ _</Translation>
       </Text>
-      <Text Id="__SingleUse_TUET" Alignment="Left" TypographyId="Typography4">
+      <Text Id="__SingleUse_TUET" Alignment="Center" TypographyId="Typography7">
         <Translation Language="GB">&lt;&gt;</Translation>
       </Text>
       <Text Id="__SingleUse_NSU1" Alignment="Center" TypographyId="Typography2">
@@ -99,6 +135,8 @@
     <Typography Id="Typography3" Font="verdana.ttf" Size="104" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
     <Typography Id="Typography4" Font="verdana.ttf" Size="50" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
     <Typography Id="Typography5" Font="verdana.ttf" Size="56" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
-    <Typography Id="Typography6" Font="verdana.ttf" Size="24" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="." WildcardCharacterRanges="0-9" />
+    <Typography Id="Typography6" Font="verdanab.ttf" Size="24" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="._ -!" WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Typography7" Font="verdanab.ttf" Size="36" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="_ -!" WildcardCharacterRanges="0-9,A-Z,a-z" />
+    <Typography Id="Typography8" Font="verdana.ttf" Size="16" Bpp="4" IsVector="no" Direction="LTR" FallbackCharacter="?" WildcardCharacters="_ -!" WildcardCharacterRanges="0-9,A-Z,a-z" />
   </Typographies>
 </TextDatabase>

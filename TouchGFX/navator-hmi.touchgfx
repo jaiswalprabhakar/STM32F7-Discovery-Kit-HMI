@@ -684,18 +684,17 @@
           {
             "Type": "TextArea",
             "Name": "txtOtpDisplay",
-            "X": 259,
-            "Y": 82,
-            "Width": 282,
-            "Height": 57,
+            "X": 200,
+            "Y": 94,
+            "Width": 400,
+            "Height": 48,
             "TextId": "__SingleUse_TUET",
             "TextRotation": "0",
             "Color": {
-              "Red": 49,
-              "Green": 136,
-              "Blue": 151
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
             },
-            "AutoSize": true,
             "Wildcard1": {
               "TextId": "__SingleUse_SS8T",
               "UseBuffer": true,
@@ -705,10 +704,10 @@
           {
             "Type": "TextArea",
             "Name": "txtOtpStatus",
-            "X": 296,
-            "Y": 100,
-            "Width": 209,
-            "Height": 29,
+            "X": 200,
+            "Y": 58,
+            "Width": 400,
+            "Height": 22,
             "TextId": "__SingleUse_I4M1",
             "TextRotation": "0",
             "Color": {
@@ -716,15 +715,437 @@
               "Green": 136,
               "Blue": 151
             },
-            "AutoSize": true,
             "Wildcard1": {
               "TextId": "__SingleUse_HQWY",
               "UseBuffer": true,
               "BufferSize": 32
             }
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn1",
+            "X": 220,
+            "Y": 172,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_KXWE",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn2",
+            "X": 345,
+            "Y": 172,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_MHQD",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn3",
+            "X": 470,
+            "Y": 172,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_X3VO",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn4",
+            "X": 220,
+            "Y": 242,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_GF1K",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn5",
+            "X": 345,
+            "Y": 242,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_IP29",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn6",
+            "X": 470,
+            "Y": 242,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_KXOF",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn7",
+            "X": 220,
+            "Y": 312,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_48A8",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn8",
+            "X": 345,
+            "Y": 312,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_CCII",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn9",
+            "X": 470,
+            "Y": 312,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_F973",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btnClear",
+            "X": 220,
+            "Y": 382,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_clear_pressed.png",
+            "Released": "btn_clear_normal.png",
+            "TextId": "__SingleUse_FR6M",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btn0",
+            "X": 345,
+            "Y": 382,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_key_pressed.png",
+            "Released": "btn_key_normal.png",
+            "TextId": "__SingleUse_VC39",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "btnOk",
+            "X": 470,
+            "Y": 382,
+            "Width": 110,
+            "Height": 64,
+            "Pressed": "btn_ok_pressed.png",
+            "Released": "btn_ok_normal.png",
+            "TextId": "__SingleUse_BI4X",
+            "ReleasedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
           }
         ],
-        "Interactions": []
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn1"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn1"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn2"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn2"
+            }
+          },
+          {
+            "InteractionName": "Interaction3",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn3"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn3"
+            }
+          },
+          {
+            "InteractionName": "Interaction4",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn4"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn4"
+            }
+          },
+          {
+            "InteractionName": "Interaction5",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn5"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn5"
+            }
+          },
+          {
+            "InteractionName": "Interaction6",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn6"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn6"
+            }
+          },
+          {
+            "InteractionName": "Interaction7",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn7"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn7"
+            }
+          },
+          {
+            "InteractionName": "Interaction8",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn8"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn8"
+            }
+          },
+          {
+            "InteractionName": "Interaction9",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn9"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn9"
+            }
+          },
+          {
+            "InteractionName": "Interaction10",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btn0"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtn0"
+            }
+          },
+          {
+            "InteractionName": "Interaction11",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnClear"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtnClear"
+            }
+          },
+          {
+            "InteractionName": "Interaction12",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "btnOk"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onBtnOk"
+            }
+          },
+          {
+            "InteractionName": "Interaction13",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 2
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "Screen1"
+            }
+          },
+          {
+            "InteractionName": "Interaction14",
+            "Trigger": {
+              "Type": "TriggerClicked",
+              "TriggerComponent": "button_back"
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "LockScreen"
+            }
+          }
+        ]
       }
     ],
     "CustomContainerDefinitions": [],
@@ -734,7 +1155,7 @@
       "Height": 800
     },
     "SelectedColorDepth": 16,
-    "StartupScreenName": "LockScreen",
+    "StartupScreenName": "OtpScreen",
     "SelectedStartupLanguage": "GB",
     "TouchGfxPath": "../Middlewares/ST/touchgfx",
     "UIPath": ".",
