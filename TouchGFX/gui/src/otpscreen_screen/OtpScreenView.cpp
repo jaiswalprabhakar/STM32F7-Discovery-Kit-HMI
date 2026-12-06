@@ -2,6 +2,22 @@
 #include <gui/common/FrontendApplication.hpp>
 #include <stdlib.h>
 
+#include <gui/common/TotpAuth.hpp>
+#include <time.h>
+
+static const char* BIKE_TOTP_SECRET = "JBSWY3DPEHPK3PXP";
+
+static uint64_t getCurrentUtcEpoch()
+{
+#ifdef SIMULATOR
+    return static_cast<uint64_t>(time(NULL));
+#else
+    // Hardware RTC hook (replaced in Step 5 once STM32 RTC is enabled)
+    return 0ULL;
+#endif
+}
+
+
 OtpScreenView::OtpScreenView() : digitCount(0)
 {
     digits[0] = '\0';
@@ -63,7 +79,8 @@ void OtpScreenView::onBtnOk()
     uint32_t enteredCode = static_cast<uint32_t>(strtoul(digits, NULL, 10));
 
     // Step 1 test PIN: 123456 (we will swap this 1 line for TOTP once keypad works!)
-    bool isValid = (enteredCode == 123456UL);
+    //bool isValid = (enteredCode == 123456UL);
+    bool isValid = TotpAuth::verifyBase32(BIKE_TOTP_SECRET, getCurrentUtcEpoch(), enteredCode);
 
     if (isValid)
     {
