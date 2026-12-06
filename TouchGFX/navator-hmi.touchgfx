@@ -45,7 +45,7 @@
             "Y": 22,
             "Width": 200,
             "Height": 36,
-            "RelativeFilename": "icon_topology_logo.png"
+            "RelativeFilename": "icon_navator_logo.png"
           },
           {
             "Type": "Image",
@@ -525,6 +525,206 @@
             }
           }
         ]
+      },
+      {
+        "Name": "LockScreen",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "bg_lockscreen",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "bg_lockscreen.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "logo_navator",
+            "X": 220,
+            "Y": 90,
+            "Width": 360,
+            "Height": 64,
+            "RelativeFilename": "logo_navator_large.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "icon_lock_closed",
+            "X": 368,
+            "Y": 195,
+            "Width": 64,
+            "Height": 64,
+            "RelativeFilename": "icon_lock_closed.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "icon_lock_open",
+            "X": 368,
+            "Y": 195,
+            "Width": 64,
+            "Height": 64,
+            "RelativeFilename": "icon_lock_open.png"
+          },
+          {
+            "Type": "Slider",
+            "Name": "sliderUnlock",
+            "X": 140,
+            "Y": 320,
+            "Width": 520,
+            "Height": 72,
+            "IsHorizontalSlider": true,
+            "BackgroundUnselected": "slider_track_bg.png",
+            "BackgroundSelected": "slider_track_fill.png",
+            "Indicator": "slider_knob.png",
+            "IndicatorPos": 4,
+            "IndicatorMax": 455,
+            "ValueMax": 100
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtSwipeHint",
+            "X": 230,
+            "Y": 341,
+            "Width": 238,
+            "Height": 24,
+            "TextId": "__SingleUse_UA4B",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 69,
+              "Green": 200,
+              "Blue": 219
+            },
+            "AutoSize": true
+          },
+          {
+            "Type": "TextArea",
+            "Name": "systemLocked",
+            "X": 320,
+            "Y": 261,
+            "Width": 161,
+            "Height": 20,
+            "TextId": "__SingleUse_1PT7",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 63,
+              "Green": 182,
+              "Blue": 202
+            },
+            "AutoSize": true
+          }
+        ],
+        "Interactions": []
+      },
+      {
+        "Name": "OtpScreen",
+        "Components": [
+          {
+            "Type": "Image",
+            "Name": "bg_otpscreen",
+            "Width": 800,
+            "Height": 480,
+            "RelativeFilename": "bg_otpscreen.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "icon_navator_logo",
+            "X": 300,
+            "Y": 22,
+            "Width": 200,
+            "Height": 36,
+            "RelativeFilename": "icon_navator_logo.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "icon_shield_2fa",
+            "X": 724,
+            "Y": 21,
+            "Width": 56,
+            "Height": 56,
+            "RelativeFilename": "icon_shield_2fa.png"
+          },
+          {
+            "Type": "Image",
+            "Name": "otp_box_bg",
+            "X": 190,
+            "Y": 82,
+            "Width": 420,
+            "Height": 72,
+            "RelativeFilename": "otp_box_bg.png"
+          },
+          {
+            "Type": "ButtonWithLabel",
+            "Name": "button_back",
+            "X": 28,
+            "Y": 18,
+            "Width": 110,
+            "Height": 46,
+            "Pressed": "btn_back_pressed.png",
+            "Released": "btn_back_normal.png",
+            "TextId": "__SingleUse_NSU1",
+            "ReleasedColor": {
+              "Red": 72,
+              "Green": 200,
+              "Blue": 219
+            },
+            "PressedColor": {
+              "Red": 255,
+              "Green": 255,
+              "Blue": 255
+            },
+            "TextRotation": "0"
+          },
+          {
+            "Type": "Image",
+            "Name": "btn_arrow",
+            "X": 30,
+            "Y": 25,
+            "Width": 32,
+            "Height": 32,
+            "RelativeFilename": "icon_back_arrow.png"
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtOtpDisplay",
+            "X": 259,
+            "Y": 82,
+            "Width": 282,
+            "Height": 57,
+            "TextId": "__SingleUse_TUET",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 49,
+              "Green": 136,
+              "Blue": 151
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_SS8T",
+              "UseBuffer": true,
+              "BufferSize": 16
+            }
+          },
+          {
+            "Type": "TextArea",
+            "Name": "txtOtpStatus",
+            "X": 296,
+            "Y": 100,
+            "Width": 209,
+            "Height": 29,
+            "TextId": "__SingleUse_I4M1",
+            "TextRotation": "0",
+            "Color": {
+              "Red": 49,
+              "Green": 136,
+              "Blue": 151
+            },
+            "AutoSize": true,
+            "Wildcard1": {
+              "TextId": "__SingleUse_HQWY",
+              "UseBuffer": true,
+              "BufferSize": 32
+            }
+          }
+        ],
+        "Interactions": []
       }
     ],
     "CustomContainerDefinitions": [],
@@ -534,7 +734,7 @@
       "Height": 800
     },
     "SelectedColorDepth": 16,
-    "StartupScreenName": "Screen1",
+    "StartupScreenName": "LockScreen",
     "SelectedStartupLanguage": "GB",
     "TouchGfxPath": "../Middlewares/ST/touchgfx",
     "UIPath": ".",

@@ -1,0 +1,63 @@
+NAVATOR E-BIKE HMI — COMPLETE ICON, LOGO & BACKGROUND PACK (800x480)
+Target: STM32F769I-DISCO | TouchGFX Designer 4.27.0
+====================================================================
+
+HOW TO INSTALL:
+1. Extract all PNG files from `TouchGFX/assets/images/` directly into:
+   C:\TouchGFXProjects\E-BIKE-HMI\TouchGFX\assets\images\
+2. Reopen TouchGFX Designer — all 37 transparent PNGs and backgrounds
+   appear automatically in the Images tab (no watermarks, exact sizes).
+
+--------------------------------------------------------------------
+1. MAIN RIDING DASHBOARD (Screen1)
+--------------------------------------------------------------------
+File                     Size (WxH)   Widget Type     Suggested (X, Y)
+bg_dashboard.png         800 x 480    Image           (0, 0)
+icon_navator_logo.png    200 x  36    Image           (300, 22)
+icon_turn_left.png        56 x  48    Image           (48, 16)
+icon_phone.png            48 x  48    Image           (136, 16)
+icon_warning.png          48 x  48    Image           (206, 16)
+icon_highbeam.png         56 x  48    Image           (548, 16)
+icon_lowbeam.png          56 x  48    Image           (618, 16)
+icon_turn_right.png       56 x  48    Image           (696, 16)
+bat_empty.png             42 x  64    Image Progress  (60, 206)  [Background]
+bat_full.png              42 x  64    Image Progress  (60, 206)  [Indicator, Up]
+icon_bike_center.png      88 x  64    Image           (356, 316)
+arc_red.png              360 x  72    Image           (220, 378) [PAS 4-5]
+arc_amber.png            360 x  72    Image           (220, 378) [PAS 3]
+arc_green.png            360 x  72    Image           (220, 378) [PAS 1-2]
+arc_cyan.png             360 x  72    Image           (220, 378) [PAS 0]
+icon_odo.png              40 x  32    Image           (46, 396)
+icon_trip.png             44 x  32    Image           (622, 396)
+
+--------------------------------------------------------------------
+2. SWIPE-TO-UNLOCK SCREEN (LockScreen)
+--------------------------------------------------------------------
+File                     Size (WxH)   Widget Type     Suggested (X, Y)
+bg_lockscreen.png        800 x 480    Image           (0, 0)
+logo_navator_large.png   360 x  64    Image           (220, 90)
+icon_lock_closed.png      64 x  64    Image           (368, 195)
+icon_lock_open.png        64 x  64    Image           (368, 195) [Swap on unlock]
+slider_track_bg.png      520 x  72    Slider          (140, 320) [Background]
+slider_track_fill.png    520 x  72    Slider          (140, 320) [Indicator]
+slider_knob.png           64 x  64    Slider          (140, 320) [Knob]
+
+--------------------------------------------------------------------
+3. TOTP 2FA ENTRY SCREEN (OtpScreen)
+--------------------------------------------------------------------
+File                     Size (WxH)   Widget Type     Suggested (X, Y)
+bg_otpscreen.png         800 x 480    Image           (0, 0)
+icon_navator_logo.png    200 x  36    Image           (300, 22)
+icon_shield_2fa.png       56 x  56    Image           (720, 14)
+otp_box_bg.png           420 x  72    Image           (190, 82)
+btn_back_normal.png      110 x  46    Button w/Label  (24, 18)   [Released]
+btn_back_pressed.png     110 x  46    Button w/Label  (24, 18)   [Pressed]
+icon_back_arrow.png       32 x  32    Image           (30, 25)
+btn_key_normal.png       110 x  64    Button w/Label  3x4 Grid   [0-9 Released]
+btn_key_pressed.png      110 x  64    Button w/Label  3x4 Grid   [0-9 Pressed]
+btn_clear_normal.png     110 x  64    Button w/Label  (220, 382) [CLR Released]
+btn_clear_pressed.png    110 x  64    Button w/Label  (220, 382) [CLR Pressed]
+btn_ok_normal.png        110 x  64    Button w/Label  (470, 382) [OK Released]
+btn_ok_pressed.png       110 x  64    Button w/Label  (470, 382) [OK Pressed]
+icon_otp_valid.png        48 x  48    Image           (622, 94)  [Hide/Show]
+icon_otp_error.png        48 x  48    Image           (622, 94)  [Hide/Show]

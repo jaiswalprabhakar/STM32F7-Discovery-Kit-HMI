@@ -4,7 +4,33 @@
     <Language Id="GB" />
   </Languages>
   <Texts>
+    <TextGroup Id="Group1">
+      <Text Id="KEY_LABEL" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+    </TextGroup>
     <TextGroup Id="Unsorted">
+      <Text Id="__SingleUse_HQWY" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">Enter 6-Digit OTP</Translation>
+      </Text>
+      <Text Id="__SingleUse_I4M1" Alignment="Center" TypographyId="Typography6">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_SS8T" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">_ _ _ _ _ _</Translation>
+      </Text>
+      <Text Id="__SingleUse_TUET" Alignment="Left" TypographyId="Typography4">
+        <Translation Language="GB">&lt;&gt;</Translation>
+      </Text>
+      <Text Id="__SingleUse_NSU1" Alignment="Center" TypographyId="Typography2">
+        <Translation Language="GB">BACK</Translation>
+      </Text>
+      <Text Id="__SingleUse_1PT7" Alignment="Left" TypographyId="Default">
+        <Translation Language="GB">E-BIKE LOCKED</Translation>
+      </Text>
+      <Text Id="__SingleUse_UA4B" Alignment="Left" TypographyId="Typography6">
+        <Translation Language="GB">SWIPE TO UNLOCK </Translation>
+      </Text>
       <Text Id="__SingleUse_ITTO" Alignment="Left" TypographyId="Typography5">
         <Translation Language="GB">5</Translation>
       </Text>

@@ -570,9 +570,29 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/common/FrontendApplication.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/gui/LockScreenPresenter.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/lockscreen_screen/LockScreenPresenter.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/gui/LockScreenView.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/lockscreen_screen/LockScreenView.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/gui/Model.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/model/Model.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/gui/OtpScreenPresenter.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/otpscreen_screen/OtpScreenPresenter.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/gui/OtpScreenView.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/gui/src/otpscreen_screen/OtpScreenView.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/gui/Screen1Presenter.cpp</name>
@@ -765,6 +785,16 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/common/FrontendApplicationBase.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/LockScreenViewBase.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/lockscreen_screen/LockScreenViewBase.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/OtpScreenViewBase.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/otpscreen_screen/OtpScreenViewBase.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/Screen1ViewBase.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/gui_generated/src/screen1_screen/Screen1ViewBase.cpp</locationURI>
@@ -815,6 +845,61 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_bg_dashboard.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/image_bg_lockscreen.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_bg_lockscreen.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_bg_otpscreen.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_bg_otpscreen.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_back_normal.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_back_normal.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_back_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_back_pressed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_clear_normal.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_clear_normal.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_clear_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_clear_pressed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_key_normal.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_key_normal.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_key_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_key_pressed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_ok_normal.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_ok_normal.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_btn_ok_pressed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_btn_ok_pressed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_icon_back_arrow.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_back_arrow.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/image_icon_bike_center.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_bike_center.cpp</locationURI>
@@ -825,9 +910,24 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_highbeam.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/image_icon_lock_closed.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_lock_closed.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_icon_lock_open.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_lock_open.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/image_icon_lowbeam.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_lowbeam.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_icon_navator_logo.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_navator_logo.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/generated/image_icon_odo.cpp</name>
@@ -835,9 +935,24 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_odo.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/image_icon_otp_error.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_otp_error.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_icon_otp_valid.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_otp_valid.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/image_icon_phone.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_phone.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_icon_shield_2fa.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_shield_2fa.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/generated/image_icon_topology_logo.cpp</name>
@@ -865,9 +980,34 @@
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_icon_warning.cpp</locationURI>
 		</link>
 		<link>
+			<name>Application/User/generated/image_logo_navator_large.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_logo_navator_large.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_otp_box_bg.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_otp_box_bg.cpp</locationURI>
+		</link>
+		<link>
 			<name>Application/User/generated/image_screen-bg.cpp</name>
 			<type>1</type>
 			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_screen-bg.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_slider_knob.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_slider_knob.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_slider_track_bg.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_slider_track_bg.cpp</locationURI>
+		</link>
+		<link>
+			<name>Application/User/generated/image_slider_track_fill.cpp</name>
+			<type>1</type>
+			<locationURI>PARENT-1-PROJECT_LOC/TouchGFX/generated/images/src/image_slider_track_fill.cpp</locationURI>
 		</link>
 		<link>
 			<name>Application/User/generated/LanguageGb.cpp</name>
