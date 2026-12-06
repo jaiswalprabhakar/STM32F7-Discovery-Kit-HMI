@@ -11,7 +11,10 @@ public:
     virtual ~LockScreenView() {}
     virtual void setupScreen();
     virtual void tearDownScreen();
+    virtual void handleTickEvent();
+    virtual void onUnlockSliderConfirmed(int value);
 protected:
+    bool snappingBack;
 };
 
 #endif // LOCKSCREENVIEW_HPP

@@ -561,6 +561,7 @@
             "Y": 195,
             "Width": 64,
             "Height": 64,
+            "Visible": false,
             "RelativeFilename": "icon_lock_open.png"
           },
           {
@@ -583,8 +584,8 @@
             "Name": "txtSwipeHint",
             "X": 230,
             "Y": 341,
-            "Width": 238,
-            "Height": 24,
+            "Width": 261,
+            "Height": 29,
             "TextId": "__SingleUse_UA4B",
             "TextRotation": "0",
             "Color": {
@@ -611,7 +612,32 @@
             "AutoSize": true
           }
         ],
-        "Interactions": []
+        "Interactions": [
+          {
+            "InteractionName": "Interaction1",
+            "Trigger": {
+              "Type": "TriggerPhysicalButtonClicked",
+              "ButtonKey": 1
+            },
+            "Action": {
+              "Type": "ActionGotoScreen",
+              "ScreenTransitionType": "ScreenTransitionSlide",
+              "ScreenTransitionDirection": "East",
+              "ActionComponent": "OtpScreen"
+            }
+          },
+          {
+            "InteractionName": "Interaction2",
+            "Trigger": {
+              "Type": "TriggerSliderValueConfirmed",
+              "TriggerComponent": "sliderUnlock"
+            },
+            "Action": {
+              "Type": "ActionCustom",
+              "FunctionName": "onUnlockSliderConfirmed"
+            }
+          }
+        ]
       },
       {
         "Name": "OtpScreen",
@@ -675,7 +701,7 @@
           {
             "Type": "Image",
             "Name": "btn_arrow",
-            "X": 30,
+            "X": 29,
             "Y": 25,
             "Width": 32,
             "Height": 32,
@@ -1155,7 +1181,7 @@
       "Height": 800
     },
     "SelectedColorDepth": 16,
-    "StartupScreenName": "OtpScreen",
+    "StartupScreenName": "LockScreen",
     "SelectedStartupLanguage": "GB",
     "TouchGfxPath": "../Middlewares/ST/touchgfx",
     "UIPath": ".",
